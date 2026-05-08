@@ -1,0 +1,37 @@
+{
+  "version": "V5",
+  "dataset": "DATASET_FIXED.json",
+  "model": "alger-ia/dziribert",
+  "train_n": 996,
+  "val_n": 214,
+  "test_n": 214,
+  "test": {
+    "f1": 0.7283,
+    "precision": 0.6799,
+    "recall": 0.7842,
+    "accuracy": 0.9374,
+    "mcc": 0.839,
+    "kappa": 0.8389,
+    "f1_LOC": 0.7457,
+    "f1_FAC": 0.6667,
+    "f1_ORG": 0
+  },
+  "val": {
+    "f1": 0.7565
+  },
+  "config": {
+    "label_list": [
+      "O",
+      "B-LOC",
+      "I-LOC",
+      "B-FAC",
+      "I-FAC"
+    ],
+    "warmup_steps": 100,
+    "label_smoothing": 0.1,
+    "epochs": 18,
+    "batch_size": 16,
+    "lr": 3e-05,
+    "augmented_n": 565
+  }
+}

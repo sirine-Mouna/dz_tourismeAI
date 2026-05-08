@@ -1,0 +1,4691 @@
+{
+  "phare de stora": {
+    "nom_propre": "Phare de Stora",
+    "wilaya": "Skikda",
+    "id_wikidata": "Q3378512",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "قرية آزرا بتيقزيرت": {
+    "nom_propre": "Village d'Azra",
+    "wilaya": "Tizi Ouzou",
+    "id_wikidata": "Q126491208",
+    "type": "ville touristique",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "تيزي وزو": {
+    "nom_propre": "Tizi Ouzou",
+    "wilaya": "Tizi Ouzou",
+    "id_wikidata": "Q233645",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "cascada ta3 lchiffa": {
+    "nom_propre": "GFACes de la Chiffa",
+    "wilaya": "Blida",
+    "id_wikidata": "Q3111021",
+    "type": "naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "hoggar": {
+    "nom_propre": "Hoggar",
+    "wilaya": "Tamanrasset",
+    "id_wikidata": "Q26399",
+    "type": "montagne",
+    "periode": "Touareg",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "mila l9dima": {
+    "nom_propre": "Vieux Mila",
+    "wilaya": "Mila",
+    "id_wikidata": "Q121406611",
+    "type": "ville touristique",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "mosquée de sidi bellahsen": {
+    "nom_propre": "mosquée Sidi Bel Hassan",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "Q12243283",
+    "type": "mosquée",
+    "periode": "zianide",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "mosquée de othman ibn affan": {
+    "nom_propre": "mosquée Othman Ibn Affan",
+    "wilaya": "Boumerdès",
+    "id_wikidata": "Q110288564",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage la vieille calle": {
+    "nom_propre": "La Vieille Calle",
+    "wilaya": "El Tarf",
+    "id_wikidata": "Q3213567",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "santa cruz": {
+    "nom_propre": "Fort Santa Cruz",
+    "wilaya": "Oran",
+    "id_wikidata": "Q3078028",
+    "type": "monument",
+    "periode": "espagnole",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "roman theatre of timgad": {
+    "nom_propre": "Theatre romain de Timgad",
+    "wilaya": "Batna",
+    "id_wikidata": "Q459629",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "mosaïque numero inventaire 61": {
+    "nom_propre": "Mosaïque de Timgad",
+    "wilaya": "Batna",
+    "id_wikidata": "Q131604985",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "وادي سوف": {
+    "nom_propre": "Oued Souf",
+    "wilaya": "El Oued",
+    "id_wikidata": "Q641038",
+    "type": "ville touristique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "lksar ta3 bechar": {
+    "nom_propre": "Ksar de Bechar",
+    "wilaya": "Bechar",
+    "id_wikidata": "",
+    "type": "palais",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "ghoufi": {
+    "nom_propre": "Ghoufi",
+    "wilaya": "Batna",
+    "id_wikidata": "Q960102",
+    "type": "montagne",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "mansourah": {
+    "nom_propre": "Mansourah",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "Q3286591",
+    "type": "site archéologique",
+    "periode": "merinide",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "maqam echahid": {
+    "nom_propre": "Memorial du Martyr",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3056085",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "barrage de gargar": {
+    "nom_propre": "Barrage de Gargar",
+    "wilaya": "Relizane",
+    "id_wikidata": "Q2884950",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "شواطئ جيجل": {
+    "nom_propre": "Plages de Jijel",
+    "wilaya": "Jijel",
+    "id_wikidata": "Q235718",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "مقام الشهيد": {
+    "nom_propre": "Memorial du Martyr",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3056085",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "hammam meskhoutine": {
+    "nom_propre": "Hammam Meskhoutine",
+    "wilaya": "Guelma",
+    "id_wikidata": "Q3126504",
+    "type": "source d'eau",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "kalaa beni hammad": {
+    "nom_propre": "Kalaa Beni Hammad",
+    "wilaya": "M'Sila",
+    "id_wikidata": "Q500367",
+    "type": "site archéologique",
+    "periode": "hammadite",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "mosquée de sidi okba": {
+    "nom_propre": "mosquée Sidi Okba",
+    "wilaya": "Biskra",
+    "id_wikidata": "Q48813977",
+    "type": "mosquée",
+    "periode": "omeyyade",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "ldjamaa elkebir": {
+    "nom_propre": "Djamaa El Kebir",
+    "wilaya": "Alger",
+    "id_wikidata": "Q1142994",
+    "type": "mosquée",
+    "periode": "almoravide",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ruines de tipaza": {
+    "nom_propre": "Tipaza",
+    "wilaya": "Tipaza",
+    "id_wikidata": "Q235814",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "تيكجدة": {
+    "nom_propre": "Tikjda",
+    "wilaya": "Bouira",
+    "id_wikidata": "Q3528392",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "mosquée salah bey": {
+    "nom_propre": "mosquée Salah Bey",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q3324897",
+    "type": "mosquée",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage de bou-zadjar": {
+    "nom_propre": "Plage Bouzedjar",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "Q2922756",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "bab al-bhar": {
+    "nom_propre": "Porte de la Mer",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q16670750",
+    "type": "monument",
+    "periode": "hammadite",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "lparc ta3 hamma": {
+    "nom_propre": "Jardin d'Essai",
+    "wilaya": "Alger",
+    "id_wikidata": "Q608638",
+    "type": "parc",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "la vache qui pleure": {
+    "nom_propre": "La vache qui pleure",
+    "wilaya": "Illizi",
+    "id_wikidata": "Q111748239",
+    "type": "site archéologique",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "chrea": {
+    "nom_propre": "Chrea",
+    "wilaya": "Blida",
+    "id_wikidata": "Q959927",
+    "type": "montagne",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "جيجل": {
+    "nom_propre": "Jijel",
+    "wilaya": "Skikda",
+    "id_wikidata": "Q235718",
+    "type": "wilaya",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "tombeau de tin hinan": {
+    "nom_propre": "Tombeau de Tin Hinan",
+    "wilaya": "Tamanrasset",
+    "id_wikidata": "Q2444691",
+    "type": "monument",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "mila l-9dima": {
+    "nom_propre": "Vieux Mila",
+    "wilaya": "Mila",
+    "id_wikidata": "Q121406611",
+    "type": "ville historique",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "تمنراست": {
+    "nom_propre": "Tamanrasset",
+    "wilaya": "Tamanrasset",
+    "id_wikidata": "Q229467",
+    "type": "wilaya",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "grande mosquée 1er nevembre 1954 (batna)": {
+    "nom_propre": "Grande mosquée 1er novembre 1954",
+    "wilaya": "Batna",
+    "id_wikidata": "Q3324855",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "محمية بورقاص": {
+    "nom_propre": "Reserve de Bourgass",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "",
+    "type": "naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage fi chetaibi": {
+    "nom_propre": "Plage de chetaibi",
+    "wilaya": "Annaba",
+    "id_wikidata": "Q1649293",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "palais ta3 ahmed bey": {
+    "nom_propre": "Palais Ahmed Bey",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q12232975",
+    "type": "palais",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "sou9 ta3 ouargla": {
+    "nom_propre": "Marche de Ouargla",
+    "wilaya": "Ouargla",
+    "id_wikidata": "",
+    "type": "marché",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "capitol of timgad": {
+    "nom_propre": "Timgad",
+    "wilaya": "Batna",
+    "id_wikidata": "Q459629",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "mosquée ba abderrahmane": {
+    "nom_propre": "mosquée Ba Abderrahmane",
+    "wilaya": "Ghardaïa",
+    "id_wikidata": "Q65643588",
+    "type": "mosquée",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ghabat el koube": {
+    "nom_propre": "Foret de Kouba",
+    "wilaya": "Alger",
+    "id_wikidata": "Q25387783",
+    "type": "naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "smala ta3 l-emir abdelkader": {
+    "nom_propre": "Z'Malet El Emir",
+    "wilaya": "Tiaret",
+    "id_wikidata": "Q1650876",
+    "type": "ville touristique",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "المشور": {
+    "nom_propre": "El Mechouar",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "Q2467737",
+    "type": "palais",
+    "periode": "zianide",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "phare ta3 cap sigli": {
+    "nom_propre": "Cap Sigli",
+    "wilaya": "Tipaza",
+    "id_wikidata": "Q2937121",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "byzantine fort of timgad": {
+    "nom_propre": "Timgad",
+    "wilaya": "Batna",
+    "id_wikidata": "Q459629",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "djamaa l amir abd el kader": {
+    "nom_propre": "mosquée emir Abdelkader",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q3846204",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "sidi ghanem": {
+    "nom_propre": "Sidi Ghanem",
+    "wilaya": "Oran",
+    "id_wikidata": "Q3324895",
+    "type": "mosquée",
+    "periode": "omeyyade",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "tikjda": {
+    "nom_propre": "Tikjda",
+    "wilaya": "Bouira",
+    "id_wikidata": "Q3528392",
+    "type": "parc",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage de beni haoua": {
+    "nom_propre": "Plage Beni Haoua",
+    "wilaya": "Chlef",
+    "id_wikidata": "Q2895897",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "sidi msid": {
+    "nom_propre": "Pont de Sidi M'Cid",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q12205505",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "bouira": {
+    "nom_propre": "Bouira",
+    "wilaya": "Bouira",
+    "id_wikidata": "Q233655",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "pont de sidi m'cid": {
+    "nom_propre": "Pont de Sidi M'Cid",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q12205505",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "mosquée ketechawa": {
+    "nom_propre": "mosquée Ketchaoua",
+    "wilaya": "Alger",
+    "id_wikidata": "Q1361640",
+    "type": "mosquée",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "alger plage": {
+    "nom_propre": "Plage d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "hammam essalihine": {
+    "nom_propre": "Hammam Essalihine",
+    "wilaya": "Khenchela",
+    "id_wikidata": "Q3126466",
+    "type": "source d'eau",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "عين الباردة": {
+    "nom_propre": "Ain Albarda",
+    "wilaya": "Mila",
+    "id_wikidata": "Q2828114",
+    "type": "naturel",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "lksar l9dim ta3 taghit": {
+    "nom_propre": "Ksar de Taghit",
+    "wilaya": "Bechar",
+    "id_wikidata": "Q89627398",
+    "type": "palais",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "la plage": {
+    "nom_propre": "Plage de Seraidi",
+    "wilaya": "Annaba",
+    "id_wikidata": "Q3479119",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "mosquée sidi ghanem": {
+    "nom_propre": "mosquée Sidi Ghanem",
+    "wilaya": "Mila",
+    "id_wikidata": "Q3324895",
+    "type": "mosquée",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "loued": {
+    "nom_propre": "Oued Biskra",
+    "wilaya": "Biskra",
+    "id_wikidata": "Q3358005",
+    "type": "naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "بني عباس": {
+    "nom_propre": "Beni Abbès",
+    "wilaya": "Bechar",
+    "id_wikidata": "Q837482",
+    "type": "palais",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ain el fouara": {
+    "nom_propre": "Ain El Fouara",
+    "wilaya": "Sétif",
+    "id_wikidata": "Q3076109",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "tassili n'ajjer": {
+    "nom_propre": "Tassili n'Ajjer",
+    "wilaya": "Illizi",
+    "id_wikidata": "Q190048",
+    "type": "site archéologique",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ghardaia": {
+    "nom_propre": "Ghardaïa",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q17601",
+    "type": "wilaya",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ouargla": {
+    "nom_propre": "Ouargla",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q235709",
+    "type": "wilaya",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "متحف باردو": {
+    "nom_propre": "musée du Bardo",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3341729",
+    "type": "musée",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "djemila": {
+    "nom_propre": "Djemila",
+    "wilaya": "Sétif",
+    "id_wikidata": "Q457362",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "حديقة الحامة": {
+    "nom_propre": "Jardin d'Essai du Hamma",
+    "wilaya": "Alger",
+    "id_wikidata": "Q608638",
+    "type": "parc",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "plage el tamzit": {
+    "nom_propre": "Plage de Tamzit",
+    "wilaya": "Chlef",
+    "id_wikidata": "Q23842326",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "mosquée al-nour de relizane": {
+    "nom_propre": "mosquée Al Nour",
+    "wilaya": "Alger",
+    "id_wikidata": "Q114902743",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "theatre romain de guelma": {
+    "nom_propre": "Theatre de Guelma",
+    "wilaya": "Guelma",
+    "id_wikidata": "Q3532345",
+    "type": "Théâtre",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "تاغيت": {
+    "nom_propre": "Taghit",
+    "wilaya": "Bechar",
+    "id_wikidata": "Q3052604",
+    "type": "palais",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "عين البيضاء": {
+    "nom_propre": "Aïn Beïda",
+    "wilaya": "Oum El Bouaghi",
+    "id_wikidata": "Q2828116",
+    "type": "ville touristique",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "الكهوف العجيبة": {
+    "nom_propre": "La Grotte Merveilleuse",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "",
+    "type": "grotte",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "lfoggara": {
+    "nom_propre": "Foggara",
+    "wilaya": "Adrar",
+    "id_wikidata": "Q1435210",
+    "type": "monument",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "biskra": {
+    "nom_propre": "Biskra",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q458402",
+    "type": "wilaya",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "زاوية كنتة": {
+    "nom_propre": "Zaouiet Kounta",
+    "wilaya": "Adrar",
+    "id_wikidata": "Q2702097",
+    "type": "zaouia",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "beni mzab": {
+    "nom_propre": "M'zab",
+    "wilaya": "Ghardaïa",
+    "id_wikidata": "Q210496",
+    "type": "palais",
+    "periode": "mozabite",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "chateau de ben gana": {
+    "nom_propre": "Dar Bengana/Dar Meriem",
+    "wilaya": "Skikda",
+    "id_wikidata": "Q113835077",
+    "type": "palais",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "lksar ta3 lbibans": {
+    "nom_propre": "Portes de fer",
+    "wilaya": "Bordj Bou Arreridj",
+    "id_wikidata": "Q3410582",
+    "type": "palais",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "balcons de ghoufi": {
+    "nom_propre": "Balcons de Ghoufi",
+    "wilaya": "Batna",
+    "id_wikidata": "Q960102",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ait mansour": {
+    "nom_propre": "GFACes d'Ait Mansour",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q135266067",
+    "type": "naturel",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "chenoua (plage)": {
+    "nom_propre": "Plage de Chenoua",
+    "wilaya": "Tipaza",
+    "id_wikidata": "Q2962657",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "تيمقاد": {
+    "nom_propre": "Timgad",
+    "wilaya": "Batna",
+    "id_wikidata": "Q459629",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "tamesguida": {
+    "nom_propre": "Tamesguida",
+    "wilaya": "Blida",
+    "id_wikidata": "Q3514781",
+    "type": "naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "le monastère de tibhirine": {
+    "nom_propre": "Monastère de Tibhirine / Abbaye Notre-Dame de l'Atlas",
+    "wilaya": "Medea",
+    "id_wikidata": "Q1775739",
+    "type": "parc",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "mosquée sidi boumediene": {
+    "nom_propre": "mosquée Sidi Boumediene",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "Q2467711",
+    "type": "mosquée",
+    "periode": "merinide",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "العزازڨة": {
+    "nom_propre": "Azazga",
+    "wilaya": "Tizi Ouzou",
+    "id_wikidata": "Q2875102",
+    "type": "ville touristique",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "جانت": {
+    "nom_propre": "Djanet",
+    "wilaya": "Illizi",
+    "id_wikidata": "Q638523",
+    "type": "ville touristique",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage ta3 zeralda": {
+    "nom_propre": "Zeralda",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3576442",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "theatre romain de rusicade": {
+    "nom_propre": "Theatre de Rusicade",
+    "wilaya": "Skikda",
+    "id_wikidata": "Q3532348",
+    "type": "Théâtre",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "el kala": {
+    "nom_propre": "El Kala",
+    "wilaya": "El Tarf",
+    "id_wikidata": "Q3213567",
+    "type": "naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "lassekrem": {
+    "nom_propre": "Assekrem",
+    "wilaya": "Tamanrasset",
+    "id_wikidata": "Q2866970",
+    "type": "naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "قلعة بني حماد": {
+    "nom_propre": "Kalaa des Beni Hammad",
+    "wilaya": "M'Sila",
+    "id_wikidata": "Q500367",
+    "type": "palais",
+    "periode": "hammadite",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage ta3 gendark": {
+    "nom_propre": "Jean d'arc",
+    "wilaya": "Skikda",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "park ta3 mall setif": {
+    "nom_propre": "Park Mall Setif",
+    "wilaya": "Sétif",
+    "id_wikidata": "Q21979679",
+    "type": "parc",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "واحة القرارة": {
+    "nom_propre": "El Guerrara",
+    "wilaya": "Biskra",
+    "id_wikidata": "Q3049942",
+    "type": "desert",
+    "periode": "mozabite",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "oureah plage": {
+    "nom_propre": "Plage de Oureah",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q23833966",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "tiddis": {
+    "nom_propre": "Tiddis",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q1396850",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "qasbah ta3 dzair": {
+    "nom_propre": "Casbah d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q662102",
+    "type": "site historique",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "zawiya": {
+    "nom_propre": "Zaouia de Kenadsa",
+    "wilaya": "Bechar",
+    "id_wikidata": "Q3574880",
+    "type": "zaouia",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "3 caves el harrach": {
+    "nom_propre": "Les 3 caves",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "",
+    "type": "naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "telepherique ta3 constantine": {
+    "nom_propre": "Telepherique de Constantine",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q3532325",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "سور الغزلان": {
+    "nom_propre": "Sour El Ghozlane",
+    "wilaya": "Bouira",
+    "id_wikidata": "Q3491157",
+    "type": "ville touristique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "stora": {
+    "nom_propre": "Stora",
+    "wilaya": "Skikda",
+    "id_wikidata": "Q3499778",
+    "type": "mer/plage",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "souk ahras": {
+    "nom_propre": "Souk Ahras",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q236772",
+    "type": "wilaya",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "madaure": {
+    "nom_propre": "Madaure",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "Q11936307",
+    "type": "site archéologique",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "muraille de tebessa": {
+    "nom_propre": "Muraille de Tebessa",
+    "wilaya": "Tebessa",
+    "id_wikidata": "Q2452900",
+    "type": "ville touristique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage de blerouna": {
+    "nom_propre": "Plage de Blerouna",
+    "wilaya": "Tizi Ouzou",
+    "id_wikidata": "Q23820696",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ksar ta3 illizi": {
+    "nom_propre": "Ksar d'Illizi",
+    "wilaya": "Illizi",
+    "id_wikidata": "",
+    "type": "palais",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "مستغانم": {
+    "nom_propre": "Mostaganem",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q221445",
+    "type": "wilaya",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "مرسى الحجاج": {
+    "nom_propre": "Marsa El Hadjadj",
+    "wilaya": "Skikda",
+    "id_wikidata": "Q3295026",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "musée cirta": {
+    "nom_propre": "musée de Cirta",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q3341600",
+    "type": "musée",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "constantine": {
+    "nom_propre": "Constantine",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q232043",
+    "type": "wilaya",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "park ta3 taza": {
+    "nom_propre": "Parc national de Taza",
+    "wilaya": "Jijel",
+    "id_wikidata": "Q3352098",
+    "type": "naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage de tafsout": {
+    "nom_propre": "Plage de Tafsout",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "Q133351274",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "tombeau de la chretienne": {
+    "nom_propre": "Tombeau de la Chretienne",
+    "wilaya": "Tipaza",
+    "id_wikidata": "Q3301866",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "tipaza": {
+    "nom_propre": "Tipaza",
+    "wilaya": "Sétif",
+    "id_wikidata": "Q235814",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "grande mosquée de nedroma": {
+    "nom_propre": "Grande mosquée de Nedroma",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "Q3115003",
+    "type": "mosquée",
+    "periode": "almoravide",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "الجامعة الإسلامية": {
+    "nom_propre": "mosquée emir Abdelkader",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q3846204",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "sidi khouiled": {
+    "nom_propre": "Sidi Khouiled",
+    "wilaya": "Ouargla",
+    "id_wikidata": "Q3483248",
+    "type": "ville touristique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "القصر القديم تاع ورقلة": {
+    "nom_propre": "Palais de Sedrata",
+    "wilaya": "Ouargla",
+    "id_wikidata": "Q3342600",
+    "type": "palais",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "عين مليلة": {
+    "nom_propre": "Aïn M'lila",
+    "wilaya": "Oum El Bouaghi",
+    "id_wikidata": "Q276228",
+    "type": "marché",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "أم البواقي": {
+    "nom_propre": "Oum El Bouaghi",
+    "wilaya": "Oum El Bouaghi",
+    "id_wikidata": "Q235705",
+    "type": "wilaya",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage de tenès": {
+    "nom_propre": "Plage de Tenès",
+    "wilaya": "Chlef",
+    "id_wikidata": "Q860307",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "lmusée ta3 cherchell": {
+    "nom_propre": "musée archeologique de Cherchel",
+    "wilaya": "Tipaza",
+    "id_wikidata": "Q3341543",
+    "type": "musée",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "ruines romains de tigzirt": {
+    "nom_propre": "Ruines romains de Tigzirt",
+    "wilaya": "Tizi Ouzou",
+    "id_wikidata": "Q3532300",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "blacons de ghoufi": {
+    "nom_propre": "Balcons de Ghoufi",
+    "wilaya": "Batna",
+    "id_wikidata": "Q960102",
+    "type": "montagne",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage de pins": {
+    "nom_propre": "Plage des Pins",
+    "wilaya": "Alger",
+    "id_wikidata": "Q23796361",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "timgad": {
+    "nom_propre": "Timgad",
+    "wilaya": "Batna",
+    "id_wikidata": "Q459629",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "djamaa errahman": {
+    "nom_propre": "mosquée Errahman",
+    "wilaya": "Tipaza",
+    "id_wikidata": "Q27664174",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "phare de sidi merouane": {
+    "nom_propre": "Phare de Sidi Merouane",
+    "wilaya": "Chlef",
+    "id_wikidata": "Q23013089",
+    "type": "monument",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "djebel sidi rghiss": {
+    "nom_propre": "Djebel Sidi Rghiss",
+    "wilaya": "Oum El Bouaghi",
+    "id_wikidata": "",
+    "type": "site naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "lac agulmim": {
+    "nom_propre": "Agoulmim Iker",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q23810145",
+    "type": "site naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "monument des martyrs": {
+    "nom_propre": "Mémorial du Martyr",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3056085",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "les sablettes": {
+    "nom_propre": "Plage Les Sablettes",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "casbah": {
+    "nom_propre": "Casbah de Constantine",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q17635526",
+    "type": "site historique",
+    "periode": "Ottomane",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "jardin d'essai": {
+    "nom_propre": "Jardin d'Essai du Hamma",
+    "wilaya": "Alger",
+    "id_wikidata": "Q608638",
+    "type": "parc",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "maqam shahid": {
+    "nom_propre": "Memorial du Martyr",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3056085",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "grande mosquée": {
+    "nom_propre": "Djamaâ el-Djazaïr",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2386475",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "garden city": {
+    "nom_propre": "Garden City (Alger)",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "centre commercial",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "حمام بوحجر": {
+    "nom_propre": "Hammam Bouhadjar",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "Q887319",
+    "type": "source d'eau",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "desert djanet": {
+    "nom_propre": "Djanet",
+    "wilaya": "Illizi",
+    "id_wikidata": "Q1014380",
+    "type": "site naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "timimoun": {
+    "nom_propre": "Timimoun",
+    "wilaya": "Adrar",
+    "id_wikidata": "Q1021173",
+    "type": "ville touristique",
+    "periode": "traditionnel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "taghit": {
+    "nom_propre": "Taghit",
+    "wilaya": "Béchar",
+    "id_wikidata": "Q3052604",
+    "type": "oasis",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "djanet": {
+    "nom_propre": "Djanet",
+    "wilaya": "Illizi",
+    "id_wikidata": "Q1014380",
+    "type": "site naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "حمام عين ورقة": {
+    "nom_propre": "Hammam Ain Warka",
+    "wilaya": "Naâma",
+    "id_wikidata": "",
+    "type": "source d'eau",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "setif": {
+    "nom_propre": "Setif",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q237164",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "l'arc de caracalla": {
+    "nom_propre": "Arc de Caracalla",
+    "wilaya": "Sétif",
+    "id_wikidata": "Q1952148",
+    "type": "monument",
+    "periode": "romain",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "prison romain de lambèse": {
+    "nom_propre": "Lambèse",
+    "wilaya": "Batna",
+    "id_wikidata": "Q338844",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "آثار هيبون": {
+    "nom_propre": "Hippo Regius (Annaba)",
+    "wilaya": "Annaba",
+    "id_wikidata": "Q858024",
+    "type": "site archéologique",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "ضريح إيمدغاسن": {
+    "nom_propre": "Medracen",
+    "wilaya": "Batna",
+    "id_wikidata": "Q1538575",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "négatif"
+  },
+  "theatre romain de khemissa": {
+    "nom_propre": "Theatre romain de Khemissa",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "Q3196148",
+    "type": "monument",
+    "periode": "romain",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "مداوروش": {
+    "nom_propre": "Madauros",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "Q11936307",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "المسرح الروماني": {
+    "nom_propre": "Guelma Roman Theatre",
+    "wilaya": "Guelma",
+    "id_wikidata": "Q101116126",
+    "type": "Théâtre",
+    "periode": "romain",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "casbah d'alger": {
+    "nom_propre": "Casbah d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q662102",
+    "type": "site historique",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "صومعة المنصورة": {
+    "nom_propre": "Mosquee de la Mansourah",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "Q12242783",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "تلمسان": {
+    "nom_propre": "Tlemcen",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q233632",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "bastion 23": {
+    "nom_propre": "Bastion 23",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3361082",
+    "type": "palais",
+    "periode": "ottoman",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "الجامع الكبير": {
+    "nom_propre": "Grande mosquée de Nedroma",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "Q3114982",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "القصبة": {
+    "nom_propre": "Casbah d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q662102",
+    "type": "site historique",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "سوق العصر": {
+    "nom_propre": "Souk El Asr",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q17635526",
+    "type": "site historique",
+    "periode": "numide",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "palais du bey": {
+    "nom_propre": "Palais d'Ahmed Bey",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q12232975",
+    "type": "palais",
+    "periode": "ottoman",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "قصر تاغيت القديم": {
+    "nom_propre": "Ksar de Taghit",
+    "wilaya": "Bechar",
+    "id_wikidata": "Q89627398",
+    "type": "palais",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "غرداية": {
+    "nom_propre": "Ghardaïa",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q17601",
+    "type": "wilaya",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "القصور السبعة": {
+    "nom_propre": "Les Sept Palais",
+    "wilaya": "Ghardaïa",
+    "id_wikidata": "",
+    "type": "site archéologique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "قصية دلس": {
+    "nom_propre": "Casbah de Dellys",
+    "wilaya": "Boumerdès",
+    "id_wikidata": "Q28716275",
+    "type": "site historique",
+    "periode": "historique",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "طاسيلي ناجر": {
+    "nom_propre": "Tassili N'Ajjer",
+    "wilaya": "Illizi",
+    "id_wikidata": "Q190048",
+    "type": "site archéologique",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "assekrem": {
+    "nom_propre": "Assekrem",
+    "wilaya": "Tamanrasset",
+    "id_wikidata": "Q23823514",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "جبال جرجرة": {
+    "nom_propre": "Massif du Djurdjura",
+    "wilaya": "Bouira",
+    "id_wikidata": "Q3033100",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "شريعة": {
+    "nom_propre": "Chrea",
+    "wilaya": "Blida",
+    "id_wikidata": "Q98104123",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "oasis": {
+    "nom_propre": "Oasis d'Iherir",
+    "wilaya": "Illizi",
+    "id_wikidata": "Q23810119",
+    "type": "source d'eau",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "شلالات حمام المسخوتين": {
+    "nom_propre": "Hammam Meskhoutine",
+    "wilaya": "Guelma",
+    "id_wikidata": "Q3126504",
+    "type": "site naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "yemma gouraya": {
+    "nom_propre": "Yemma Gouraya",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q3572154",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plateau lalla setti": {
+    "nom_propre": "Plateau Lalla Setti",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "Q23805768",
+    "type": "site naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "كنيسة سانتا كروز": {
+    "nom_propre": "Chapelle Santa Cruz (Oran)",
+    "wilaya": "Oran",
+    "id_wikidata": "Q2957265",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "jardin d'essai du hamma": {
+    "nom_propre": "Jardin d'Essai du Hamma",
+    "wilaya": "Alger",
+    "id_wikidata": "Q608638",
+    "type": "parc",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "basilique d'annaba": {
+    "nom_propre": "Basilique Saint-Augustin d'Annaba",
+    "wilaya": "Annaba",
+    "id_wikidata": "Q1015167",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "plage du grand phare": {
+    "nom_propre": "Plage du Grand Phare",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "شاطئ جنان الباي": {
+    "nom_propre": "Plage Jnan El Bey",
+    "wilaya": "Annaba",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "oued bibi": {
+    "nom_propre": "Plage Oued Bibi",
+    "wilaya": "Skikda",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "مسيدة": {
+    "nom_propre": "Plage de messida",
+    "wilaya": "El Tarf",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "les aftis": {
+    "nom_propre": "Plage Les Aftis",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "عين عشير": {
+    "nom_propre": "Ain Achir",
+    "wilaya": "Annaba",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage jeanne d'arc": {
+    "nom_propre": "Plage Jean d'Arc",
+    "wilaya": "Skikda",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "شاطئ كافالو": {
+    "nom_propre": "Plage Cavallo",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "les aiguades": {
+    "nom_propre": "Plage Les Aiguades",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "",
+    "type": "monument",
+    "periode": "naturel",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "تيشي": {
+    "nom_propre": "Tichy",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q2215739",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "chenoua": {
+    "nom_propre": "Plage de Chenoua",
+    "wilaya": "Tipaza",
+    "id_wikidata": "Q2962657",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "palm beach": {
+    "nom_propre": "Plage Palm Beach",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "شاطئ مطاريس": {
+    "nom_propre": "Plage Matariz",
+    "wilaya": "Tipaza",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "rocher noir": {
+    "nom_propre": "Rocher Noir",
+    "wilaya": "Boumerdès",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "سيدي فرج": {
+    "nom_propre": "Sidi Fredj",
+    "wilaya": "Alger",
+    "id_wikidata": "Q1650116",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "sidi menif": {
+    "nom_propre": "Plage Sidi Menif",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "شاطئ سوركوف": {
+    "nom_propre": "Plage Surcouf",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage figuier": {
+    "nom_propre": "Plage Figuier",
+    "wilaya": "Boumerdès",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "شاطئ البلج": {
+    "nom_propre": "Plage El Belj",
+    "wilaya": "Tipaza",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "decapole": {
+    "nom_propre": "Decapole (site archéologique)",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage madagh": {
+    "nom_propre": "Plage Madagh",
+    "wilaya": "Oran",
+    "id_wikidata": "",
+    "type": "monument",
+    "periode": "naturel",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "شاطئ رشقون": {
+    "nom_propre": "Plage Rechgoun",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "petit port": {
+    "nom_propre": "Petit Port",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "plage moscarda": {
+    "nom_propre": "Plage Moscarda",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "الاندلسيات": {
+    "nom_propre": " Les Andalouses",
+    "wilaya": "Oran",
+    "id_wikidata": "Q3230548",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "sablettes": {
+    "nom_propre": "Plage Les Sablettes",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "شاطئ ساسل": {
+    "nom_propre": "Plage Sassel",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "oued goussine": {
+    "nom_propre": "Plage Oued Goussine",
+    "wilaya": "Chlef",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "bousfer plage": {
+    "nom_propre": "Plage Bousfer",
+    "wilaya": "Oran",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "شاطئ بيدر": {
+    "nom_propre": "Plage Bider",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "تيبازة": {
+    "nom_propre": "Tipaza",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q235814",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "الكنيسة الرومانية": {
+    "nom_propre": "Basilique Sainte-Crispine",
+    "wilaya": "Tebessa",
+    "id_wikidata": "Q60746446",
+    "type": "monument",
+    "periode": "romain",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "معبد مينارف": {
+    "nom_propre": "Temple de Minerve",
+    "wilaya": "Tebessa",
+    "id_wikidata": "",
+    "type": "monument",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "مسرح قالمة": {
+    "nom_propre": "Theatre de Guelma",
+    "wilaya": "Guelma",
+    "id_wikidata": "Q101116126",
+    "type": "monument",
+    "periode": "romain",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "أهرامات لجدار": {
+    "nom_propre": "Pyramides de Jeddar",
+    "wilaya": "Tiaret",
+    "id_wikidata": "Q3032861",
+    "type": "monument",
+    "periode": "romain",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "تيارت": {
+    "nom_propre": "Tiaret",
+    "wilaya": "Tiaret",
+    "id_wikidata": "Q233258",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "تيوت": {
+    "nom_propre": "Tiout",
+    "wilaya": "Naâma",
+    "id_wikidata": "Q1582877",
+    "type": "desert",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "بجاية": {
+    "nom_propre": "Bejaia",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q233665",
+    "type": "ville touristique",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "جميلة": {
+    "nom_propre": "Djemila",
+    "wilaya": "Sétif",
+    "id_wikidata": "Q457362",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "place des martyrs": {
+    "nom_propre": "Place des Martyrs",
+    "wilaya": "Alger",
+    "id_wikidata": "Q35020466",
+    "type": "site archéologique",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "metro d'alger": {
+    "nom_propre": "Metro d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3126479",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "العاصمة": {
+    "nom_propre": "Alger",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q3561",
+    "type": "wilaya",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "مسجد كتشاوة": {
+    "nom_propre": "mosquée Ketchaoua",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2471799",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "place de l'emir abdelkader": {
+    "nom_propre": "Place de l'emir Abdelkader",
+    "wilaya": "Alger",
+    "id_wikidata": "Q16670291",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "rue larbi ben m'hidi": {
+    "nom_propre": "Rue Larbi Ben M'hidi",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3448755",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "station metro (hamma)": {
+    "nom_propre": "Station Hamma Metro d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3126479",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "musée des beaux-arts": {
+    "nom_propre": "musée National des Beaux-Arts d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2912600",
+    "type": "musée",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "station metro (jardin d'essai)": {
+    "nom_propre": "Station Jardin d'Essai – Metro d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3162444",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "notre-dame d'afrique": {
+    "nom_propre": "Basilique Notre-Dame d'Afrique",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2088381",
+    "type": "mosquée",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "كنيسة السيدة الافريقية": {
+    "nom_propre": "Basilique Notre-Dame d'Afrique",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2088381",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "بولوغين": {
+    "nom_propre": "Bologhine",
+    "wilaya": "Alger",
+    "id_wikidata": "Q370406",
+    "type": "centre-ville",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "notre dame d'afrique": {
+    "nom_propre": "Basilique Notre-Dame d'Afrique",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2088381",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "basilique": {
+    "nom_propre": "Basilique Notre-Dame d'Afrique",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2088381",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "monument": {
+    "nom_propre": "Memorial du Martyr",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3056085",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "basilique notre-dame d'afrique": {
+    "nom_propre": "Basilique Notre-Dame d'Afrique",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2088381",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "كنيسة": {
+    "nom_propre": "Basilique Notre-Dame d'Afrique",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2088381",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "باب الواد": {
+    "nom_propre": "Bab El Oued",
+    "wilaya": "Alger",
+    "id_wikidata": "Q312019",
+    "type": "centre-ville",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "mixte"
+  },
+  "بوزريعة": {
+    "nom_propre": "Bouzareah",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3019671",
+    "type": "centre-ville",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "مدام لافريك": {
+    "nom_propre": "Basilique Notre-Dame d'Afrique",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2088381",
+    "type": "mosquée",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "bridge": {
+    "nom_propre": "Pont de Sidi M'Cid",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q12205505",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "جسر سيدي مسيد": {
+    "nom_propre": "Pont Sidi M'Cid",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q12205505",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "سيدي مسيد": {
+    "nom_propre": "Pont de Sidi M'Cid",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q12205505",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "وادي الرمال": {
+    "nom_propre": "Oued Rhumel",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q2148305",
+    "type": "rivière",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ponts de cordes": {
+    "nom_propre": "Pont de Sidi M'Cid",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q12205505",
+    "type": "pont",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "بحارة": {
+    "nom_propre": "Plage Bahara",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "كاب ايفي": {
+    "nom_propre": "Cap Ivi",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q23809397",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "صبلات": {
+    "nom_propre": "Les Sablettes",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "كلوفيس": {
+    "nom_propre": "Clovis",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "بتيبور": {
+    "nom_propre": "Petit Port",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "sidi lakhedare": {
+    "nom_propre": "Sidi Lakhdar",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q3483250",
+    "type": "ville touristique",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "3ayne berahime": {
+    "nom_propre": "Ain Brahim",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q85873860",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "سيدي مجدوب": {
+    "nom_propre": "Sidi Majdoub",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "الوريعة": {
+    "nom_propre": "El Oureah",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "عين ابراهيم": {
+    "nom_propre": "Ain Brahim",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q85873860",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "عبد القادر": {
+    "nom_propre": "Sidi Abdelkader",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q2822975",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "عشعاشة": {
+    "nom_propre": "Achaacha",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q2822975",
+    "type": "ville touristique",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "سيدي منصور": {
+    "nom_propre": "Sidi Mansour",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "بوسكي": {
+    "nom_propre": "Bosquet",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "willis": {
+    "nom_propre": "Willis",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "ville touristique",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ain brahim": {
+    "nom_propre": "Ain Brahim",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q85873860",
+    "type": "mer/plage",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "cap ivi": {
+    "nom_propre": "Cap Ivi",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q23809397",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "سيدي لخضر": {
+    "nom_propre": "Sidi Lakhdar",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q3483250",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "موستالاند": {
+    "nom_propre": "Mostaland",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q125496651",
+    "type": "parc",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "صلامندر": {
+    "nom_propre": "Salamandre",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q128477306",
+    "type": "ville touristique",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "لابوانت": {
+    "nom_propre": "La Pointe",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "كاف كادوس": {
+    "nom_propre": "Kef Kadous",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "غابة بورحمة": {
+    "nom_propre": "Foret de Bourrahma",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "forêt",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "المنارة القديمة": {
+    "nom_propre": "Phare",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "وسط المدينة": {
+    "nom_propre": "Centre-ville",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q221445",
+    "type": "centre-ville",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "les douches public": {
+    "nom_propre": "Douches publiques",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "service",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "négatif"
+  },
+  "التشكيلات الصخرية": {
+    "nom_propre": "Rochers",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "naturel",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "الكهف": {
+    "nom_propre": "La Grotte Merveilleuse",
+    "wilaya": "Jijel",
+    "id_wikidata": "Q23802378",
+    "type": "grotte",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "المنبع": {
+    "nom_propre": "Source d'eau",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "source d'eau",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "المنار الكبير": {
+    "nom_propre": "Grand Phare",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "العوانة": {
+    "nom_propre": "El Aouana",
+    "wilaya": "Jijel",
+    "id_wikidata": "Q312108",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "زيامة منصورية": {
+    "nom_propre": "Ziama Mansouriah",
+    "wilaya": "Jijel",
+    "id_wikidata": "Q3575466",
+    "type": "ville touristique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "بني بلعيد": {
+    "nom_propre": "Beni Belaid",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "واد الزهور": {
+    "nom_propre": "Oued Z'hour",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "كيسير": {
+    "nom_propre": "Kissir",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "parc",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "الطريق (n43)": {
+    "nom_propre": "الطريق الوطني رقم 43",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "route",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "négatif"
+  },
+  "الفنادق": {
+    "nom_propre": "Hôtel",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "service",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "négatif"
+  },
+  "الطريق الوطني رقم 43": {
+    "nom_propre": "الطريق الوطني رقم 43",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "route",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "الأنفاق": {
+    "nom_propre": "Tunnel",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "Tunnel",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "الغابات": {
+    "nom_propre": "Foret",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "forêt",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "جيمار": {
+    "nom_propre": "Djimmar",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "ville touristique",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "الجسر الكبير": {
+    "nom_propre": "جسر",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "pont",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "الصخور العالية": {
+    "nom_propre": "Rochers",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "naturel",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "زيامة": {
+    "nom_propre": "Ziama Mansouriah",
+    "wilaya": "Jijel",
+    "id_wikidata": "Q3575466",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "مداغ": {
+    "nom_propre": "Madagh",
+    "wilaya": "Oran",
+    "id_wikidata": "Q3275202",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "عين الترك": {
+    "nom_propre": "Aïn El Turk",
+    "wilaya": "Oran",
+    "id_wikidata": "Q740498",
+    "type": "ville touristique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "les andalouses": {
+    "nom_propre": "Les Andalouses",
+    "wilaya": "Oran",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "كريشتل": {
+    "nom_propre": "Kristel",
+    "wilaya": "Oran",
+    "id_wikidata": "Q3199767",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "مرسى الكبير": {
+    "nom_propre": "Mers El Kebir",
+    "wilaya": "Oran",
+    "id_wikidata": "Q31085",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "وهران": {
+    "nom_propre": "Oran",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q231331",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "بوسفر": {
+    "nom_propre": "Bousfer",
+    "wilaya": "Oran",
+    "id_wikidata": "Q1649264",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "cap falcon": {
+    "nom_propre": "Cap Falcon",
+    "wilaya": "Oran",
+    "id_wikidata": "Q2937037",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "سان روك": {
+    "nom_propre": "Saint-Roch",
+    "wilaya": "Oran",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "شاطئ الباي": {
+    "nom_propre": "Plage du Bey",
+    "wilaya": "Oran",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "oran": {
+    "nom_propre": "Oran",
+    "wilaya": "Oran",
+    "id_wikidata": "Q231331",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "fort santa cruz": {
+    "nom_propre": "Fort Santa Cruz",
+    "wilaya": "Oran",
+    "id_wikidata": "Q134545676",
+    "type": "monument",
+    "periode": "espagnole",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "الحامة": {
+    "nom_propre": "Jardin d'Essai du Hamma",
+    "wilaya": "Alger",
+    "id_wikidata": "Q55395395",
+    "type": "parc",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "sidi fredj": {
+    "nom_propre": "Sidi Fredj",
+    "wilaya": "Alger",
+    "id_wikidata": "Q1650116",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "زرالدة": {
+    "nom_propre": "Zeralda",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2215424",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "الواجهة البحرية": {
+    "nom_propre": "Front de mer",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "حديقة التجارب": {
+    "nom_propre": "Jardin d'Essai du Hamma",
+    "wilaya": "Alger",
+    "id_wikidata": "Q55395395",
+    "type": "parc",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "la casbah": {
+    "nom_propre": "Casbah d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q662102",
+    "type": "site historique",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "front de mer": {
+    "nom_propre": "Front de mer",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "عين الفوارة": {
+    "nom_propre": "Aïn El Fouara",
+    "wilaya": "Sétif",
+    "id_wikidata": "Q3076109",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "سطيف": {
+    "nom_propre": "Setif",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q237164",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "parc d’attraction de setif": {
+    "nom_propre": "Parc d'attraction",
+    "wilaya": "Sétif",
+    "id_wikidata": "",
+    "type": "parc",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "متحف سطيف": {
+    "nom_propre": "musée de Setif",
+    "wilaya": "Sétif",
+    "id_wikidata": "Q106834544",
+    "type": "musée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "les ruines de djemila": {
+    "nom_propre": "Djemila",
+    "wilaya": "Sétif",
+    "id_wikidata": "Q457362",
+    "type": "monument",
+    "periode": "romain",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "parc mall de setif": {
+    "nom_propre": "Park Mall Setif",
+    "wilaya": "Sétif",
+    "id_wikidata": "",
+    "type": "parc",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "parc d’attraction": {
+    "nom_propre": "Parc d'attraction",
+    "wilaya": "Sétif",
+    "id_wikidata": "",
+    "type": "parc",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "قسنطينة": {
+    "nom_propre": "Constantine",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q232043",
+    "type": "wilaya",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "sidi m’cid": {
+    "nom_propre": "Pont de Sidi M'Cid",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q12205505",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "قصر أحمد باي": {
+    "nom_propre": "Palais d'Ahmed Bey",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q12232975",
+    "type": "palais",
+    "periode": "ottoman",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "مدينة الجسور المعلقة": {
+    "nom_propre": "Constantine",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q232043",
+    "type": "wilaya",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "sidi rached": {
+    "nom_propre": "Pont Sidi Rached",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q2103641",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "جسر سيدي راشد": {
+    "nom_propre": "Pont Sidi Rached",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q2103641",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "مسجد الأمير عبد القادر": {
+    "nom_propre": "mosquée emir Abdelkader",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q3846204",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "la mosquée emir abdelkader": {
+    "nom_propre": "mosquée emir Abdelkader",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q3846204",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "pont mellah slimane": {
+    "nom_propre": "Pont Mellah Slimane",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q3368272",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "pont sidi rached": {
+    "nom_propre": "Pont Sidi Rached",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q2103641",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "الهقار": {
+    "nom_propre": "Hoggar",
+    "wilaya": "Tamanrasset",
+    "id_wikidata": "Q26399",
+    "type": "montagne",
+    "periode": "Touareg",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "tassili n’ajjer": {
+    "nom_propre": "Tassili n'Ajjer",
+    "wilaya": "Tamanrasset",
+    "id_wikidata": "Q190048",
+    "type": "site archéologique",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "الطاسيلي": {
+    "nom_propre": "Tassili",
+    "wilaya": "Tamanrasset",
+    "id_wikidata": "Q190048",
+    "type": "site archéologique",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "أسكرام": {
+    "nom_propre": "Assekrem",
+    "wilaya": "Tamanrasset",
+    "id_wikidata": "Q23823515",
+    "type": "montagne",
+    "periode": "Touareg",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "الصحراء": {
+    "nom_propre": "Sahara",
+    "wilaya": "Tamanrasset",
+    "id_wikidata": "Q2338833",
+    "type": "desert",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "وادي مزاب": {
+    "nom_propre": "Vallee du Mzab",
+    "wilaya": "Ghardaïa",
+    "id_wikidata": "Q23801967",
+    "type": "site archéologique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "m’zab valley": {
+    "nom_propre": "Vallee du Mzab",
+    "wilaya": "Ghardaïa",
+    "id_wikidata": "Q23801967",
+    "type": "site archéologique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "بني يزقن": {
+    "nom_propre": "Beni Isguen",
+    "wilaya": "Ghardaïa",
+    "id_wikidata": "Q817274",
+    "type": "site archéologique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "el atteuf": {
+    "nom_propre": "El Atteuf",
+    "wilaya": "Ghardaïa",
+    "id_wikidata": "Q1884169",
+    "type": "site archéologique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "الجلفة": {
+    "nom_propre": "Djelfa",
+    "wilaya": "Djelfa",
+    "id_wikidata": "Q233233",
+    "type": "wilaya",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "عين وسارة": {
+    "nom_propre": "Aïn Oussera",
+    "wilaya": "Djelfa",
+    "id_wikidata": "Q4833293",
+    "type": "site archéologique",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "سرايدي": {
+    "nom_propre": "Seraïdi",
+    "wilaya": "Annaba",
+    "id_wikidata": "Q2215851",
+    "type": "montagne",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "سانت أوغستين": {
+    "nom_propre": "Basilique Saint-Augustin",
+    "wilaya": "Annaba",
+    "id_wikidata": "Q1015167",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "عنابة": {
+    "nom_propre": "Annaba",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q213944",
+    "type": "wilaya",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "هيبون": {
+    "nom_propre": "Hippo Regius",
+    "wilaya": "Annaba",
+    "id_wikidata": "Q858024",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "hippo regius": {
+    "nom_propre": "Hippo Regius",
+    "wilaya": "Annaba",
+    "id_wikidata": "Q858024",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "رفاس زهوان": {
+    "nom_propre": "Refes Zahouane",
+    "wilaya": "Annaba",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "annaba": {
+    "nom_propre": "Annaba",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q213944",
+    "type": "wilaya",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "غليزان": {
+    "nom_propre": "Relizane",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q236758",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "oued rhiou": {
+    "nom_propre": "Oued Rhiou",
+    "wilaya": "Relizane",
+    "id_wikidata": "Q1571443",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "relizane": {
+    "nom_propre": "Relizane",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q236758",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "بومرداس": {
+    "nom_propre": "Boumerdès",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q236752",
+    "type": "wilaya",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "زموري": {
+    "nom_propre": "Zemmouri",
+    "wilaya": "Boumerdès",
+    "id_wikidata": "Q3183565",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "دلس": {
+    "nom_propre": "Dellys",
+    "wilaya": "Boumerdès",
+    "id_wikidata": "Q3021755",
+    "type": "site archéologique",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "dellys": {
+    "nom_propre": "Dellys",
+    "wilaya": "Boumerdès",
+    "id_wikidata": "Q3021755",
+    "type": "site archéologique",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "الثنية": {
+    "nom_propre": "Thenia",
+    "wilaya": "Boumerdès",
+    "id_wikidata": "Q20127536",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "boumerdes": {
+    "nom_propre": "Boumerdès",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q236752",
+    "type": "wilaya",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "قالمة": {
+    "nom_propre": "Guelma",
+    "wilaya": "Guelma",
+    "id_wikidata": "Q235727",
+    "type": "wilaya",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "حمام دباغ": {
+    "nom_propre": "Hammam Debagh",
+    "wilaya": "Guelma",
+    "id_wikidata": "Q3126494",
+    "type": "site naturel",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "hammam debagh": {
+    "nom_propre": "Hammam Debagh",
+    "wilaya": "Guelma",
+    "id_wikidata": "Q3126494",
+    "type": "site naturel",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "سعيدة": {
+    "nom_propre": "Saïda",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q233640",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "saida": {
+    "nom_propre": "Saïda",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q233640",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "سكيكدة": {
+    "nom_propre": "Skikda",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q234227",
+    "type": "wilaya",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "فلفلة": {
+    "nom_propre": "Felfla",
+    "wilaya": "Skikda",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "العربي بن مهيدي": {
+    "nom_propre": "Plage Larbi Ben M'hidi",
+    "wilaya": "Skikda",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "كاب كاربون": {
+    "nom_propre": "Cap Carbon",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q23818419",
+    "type": "montagne",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "timqad": {
+    "nom_propre": "Timgad",
+    "wilaya": "Batna",
+    "id_wikidata": "Q459629",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "imedghassen": {
+    "nom_propre": "Medracen",
+    "wilaya": "Batna",
+    "id_wikidata": "Q124249731",
+    "type": "monument",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "lambaesis": {
+    "nom_propre": "Lambaesis",
+    "wilaya": "Batna",
+    "id_wikidata": "Q648732",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "belzma": {
+    "nom_propre": "Belezma",
+    "wilaya": "Batna",
+    "id_wikidata": "Q23836052",
+    "type": "parc",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "batna": {
+    "nom_propre": "Batna",
+    "wilaya": "Batna",
+    "id_wikidata": "Q215452",
+    "type": "wilaya",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "oras": {
+    "nom_propre": "Aurès",
+    "wilaya": "Batna",
+    "id_wikidata": "",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "menaa": {
+    "nom_propre": "Menaa",
+    "wilaya": "Batna",
+    "id_wikidata": "Q2215228",
+    "type": "montagne",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "mosquée 1 novembre": {
+    "nom_propre": "mosquée 1er Novembre",
+    "wilaya": "Batna",
+    "id_wikidata": "Q3115090",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "saint augustin": {
+    "nom_propre": "Saint Augustine Tree",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "Q113454603",
+    "type": "monument",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ghabat mechroha": {
+    "nom_propre": "Mechroha Forest",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "",
+    "type": "forêt",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "jbel ghouar": {
+    "nom_propre": "Djebel Ghouar",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "hamam tassa": {
+    "nom_propre": "Hammam Tassa",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "",
+    "type": "desert",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "kaf lafsfa": {
+    "nom_propre": "Kaf Lefsfa",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ain dalia": {
+    "nom_propre": "Ain Dalia Dam",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "",
+    "type": "barrage",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ghabet bousas": {
+    "nom_propre": "Bousas Forest",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "",
+    "type": "forêt",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "thagaste": {
+    "nom_propre": "Thagaste",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "Q402992",
+    "type": "site archéologique",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "khmissa": {
+    "nom_propre": "Khemissa",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "Q3196148",
+    "type": "site archéologique",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "sivivus": {
+    "nom_propre": "Sivivus",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "chrea national park": {
+    "nom_propre": "Chrea National Park",
+    "wilaya": "Blida",
+    "id_wikidata": "Q2671600",
+    "type": "montagne",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "gfaces de chiffa": {
+    "nom_propre": "Chiffa GFACe",
+    "wilaya": "Blida",
+    "id_wikidata": "Q23816535",
+    "type": "montagne",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "chiffa": {
+    "nom_propre": "Chiffa GFACe",
+    "wilaya": "Blida",
+    "id_wikidata": "Q23816535",
+    "type": "montagne",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "blida": {
+    "nom_propre": "Blida",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q233637",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "djbel ammar khodra": {
+    "nom_propre": "Djebel Amour",
+    "wilaya": "El Bayadh",
+    "id_wikidata": "Q23825230",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "oued deffa": {
+    "nom_propre": "Oued Deffa",
+    "wilaya": "El Bayadh",
+    "id_wikidata": "Q23816218",
+    "type": "source d'eau",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "ksar chellala": {
+    "nom_propre": "Ksar Chellala",
+    "wilaya": "El Bayadh",
+    "id_wikidata": "Q3019760",
+    "type": "palais",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "el bayadh": {
+    "nom_propre": "El Bayadh",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q235703",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "djbel amour": {
+    "nom_propre": "Djebel Amour",
+    "wilaya": "El Bayadh",
+    "id_wikidata": "Q23825230",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "oued lakhdar": {
+    "nom_propre": "Oued Lakhdar",
+    "wilaya": "El Bayadh",
+    "id_wikidata": "Q54869503",
+    "type": "source d'eau",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "sahara ta3 el bayadh": {
+    "nom_propre": "El Bayadh",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q235703",
+    "type": "wilaya",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ksour ta3 el bayadh": {
+    "nom_propre": "Ksour El Bayadh",
+    "wilaya": "El Bayadh",
+    "id_wikidata": "Q235703",
+    "type": "ville touristique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "manati9 sahrawiya fi el bayadh": {
+    "nom_propre": "Sahara El Bayadh",
+    "wilaya": "El Bayadh",
+    "id_wikidata": "Q235703",
+    "type": "desert",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "djbel ksel": {
+    "nom_propre": "Djebel Ksel",
+    "wilaya": "El Bayadh",
+    "id_wikidata": "",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "oued boualem": {
+    "nom_propre": "Oued Boualem",
+    "wilaya": "El Bayadh",
+    "id_wikidata": "",
+    "type": "source d'eau",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ksar ghassoul": {
+    "nom_propre": "Ksar Ghassoul",
+    "wilaya": "El Bayadh",
+    "id_wikidata": "",
+    "type": "ville touristique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "kasbah": {
+    "nom_propre": "Casbah d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q662102",
+    "type": "site historique",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "wadi mzab": {
+    "nom_propre": "Vallee du Mzab",
+    "wilaya": "Ghardaïa",
+    "id_wikidata": "Q23801967",
+    "type": "site archéologique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "واد جراح": {
+    "nom_propre": "Oued Djerrah",
+    "wilaya": "Tipaza",
+    "id_wikidata": "",
+    "type": "site naturel",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "سيدي سميان": {
+    "nom_propre": "Sidi Semiane",
+    "wilaya": "Tipaza",
+    "id_wikidata": "Q3483287",
+    "type": "ville touristique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "madagh": {
+    "nom_propre": "Madagh",
+    "wilaya": "Oran",
+    "id_wikidata": "Q3275202",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "jijel": {
+    "nom_propre": "Jijel",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q235718",
+    "type": "wilaya",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "اهقار": {
+    "nom_propre": "Massif de l'Ahaggar",
+    "wilaya": "Tamanrasset",
+    "id_wikidata": "Q1738137",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "palistro": {
+    "nom_propre": "Palestro (Lakhdaria)",
+    "wilaya": "Bouira",
+    "id_wikidata": "Q2522066",
+    "type": "ville touristique",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "الاخضرية": {
+    "nom_propre": "Lakhdaria",
+    "wilaya": "Bouira",
+    "id_wikidata": "Q2522066",
+    "type": "ville touristique",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "البليدة": {
+    "nom_propre": "Blida",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q233637",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "واد سوف": {
+    "nom_propre": "Oued Souf",
+    "wilaya": "El Oued",
+    "id_wikidata": "Q233651",
+    "type": "ville touristique",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "بني ميزاب": {
+    "nom_propre": "Vallee du Mzab",
+    "wilaya": "Ghardaïa",
+    "id_wikidata": "Q23801967",
+    "type": "site archéologique",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "غزدايا": {
+    "nom_propre": "Ghardaïa",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q17601",
+    "type": "wilaya",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ابن باديس": {
+    "nom_propre": "Ibn Badis University Hospital",
+    "wilaya": "Constantine",
+    "id_wikidata": "",
+    "type": "service",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "سانتا كروز": {
+    "nom_propre": "Chapelle Santa Cruz (Oran)",
+    "wilaya": "Oran",
+    "id_wikidata": "Q2957265",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "el boukaa beach": {
+    "nom_propre": "Plage El Boukaa",
+    "wilaya": "Oran",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "belghyad": {
+    "nom_propre": "Plage Belghyad",
+    "wilaya": "Oran",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "نيو بيتش": {
+    "nom_propre": "New Beach",
+    "wilaya": "Oran",
+    "id_wikidata": "Q112012759",
+    "type": "service",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "la place 1 er nov": {
+    "nom_propre": "Place du 1er Novembre (Oran)",
+    "wilaya": "Oran",
+    "id_wikidata": "",
+    "type": "centre-ville",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "مطعم أغرسان": {
+    "nom_propre": "Restaurant Igherssan",
+    "wilaya": "Constantine",
+    "id_wikidata": "",
+    "type": "service",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "نصب الاموات": {
+    "nom_propre": "Monument aux Morts (Constantine)",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q21012240",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "المسرح الجهوي قسنطينة": {
+    "nom_propre": "Theatre Regional de Constantine",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q62070288",
+    "type": "Théâtre",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "فندق سيرتا": {
+    "nom_propre": "Hôtel Cirta",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q5594630",
+    "type": "service",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "complexe letoile de lest": {
+    "nom_propre": "Complexe l'etoile de l'Est",
+    "wilaya": "Constantine",
+    "id_wikidata": "",
+    "type": "service",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "ain abid": {
+    "nom_propre": "Aïn Abid",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q2876252",
+    "type": "ville touristique",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "hôtel mariott": {
+    "nom_propre": "Hôtel Marriott Constantine",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q85753907",
+    "type": "service",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "wahran": {
+    "nom_propre": "Oran",
+    "wilaya": "Oran",
+    "id_wikidata": "Q231331",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "santa cruz fort": {
+    "nom_propre": "Chapelle Santa Cruz (Oran)",
+    "wilaya": "Oran",
+    "id_wikidata": "Q2957265",
+    "type": "monument",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "قلعة سانتا_كروز": {
+    "nom_propre": "Fort Santa Cruz",
+    "wilaya": "Oran",
+    "id_wikidata": "Q134545676",
+    "type": "monument",
+    "periode": "espagnole",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ساحة بلاص دارم": {
+    "nom_propre": "Place Blás D'Harm (Oran)",
+    "wilaya": "Oran",
+    "id_wikidata": "",
+    "type": "centre-ville",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ain turk": {
+    "nom_propre": "Aïn El Turk",
+    "wilaya": "Oran",
+    "id_wikidata": "Q740498",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "قصر الباي": {
+    "nom_propre": "Palais du Bey (Oran)",
+    "wilaya": "Oran",
+    "id_wikidata": "Q12232976",
+    "type": "palais",
+    "periode": "ottoman",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "جسر الشلالات": {
+    "nom_propre": "Pont Sidi Rached",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q2103641",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "سيدي راشد": {
+    "nom_propre": "Pont Sidi Rached",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q2103641",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "مسجد الامير عبد القادر": {
+    "nom_propre": "mosquée emir Abdelkader",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q3846204",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "igherssan": {
+    "nom_propre": "Restaurant Igherssan",
+    "wilaya": "Constantine",
+    "id_wikidata": "",
+    "type": "service",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "جسر باب القنطرة": {
+    "nom_propre": "Pont Bab El Kantara",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q3396829",
+    "type": "pont",
+    "periode": "romain",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "جسر ملاح سليمان": {
+    "nom_propre": "Pont Mellah Slimane",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q3368272",
+    "type": "pont",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "جسر مجازن الغنم": {
+    "nom_propre": "Pont Mejaz El Ghanem",
+    "wilaya": "Constantine",
+    "id_wikidata": "",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "جسرالشيطان": {
+    "nom_propre": "Pont du Diable",
+    "wilaya": "Constantine",
+    "id_wikidata": "",
+    "type": "pont",
+    "periode": "ottoman",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "جسرالشلالات": {
+    "nom_propre": "Pont Sidi Rached",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q2103641",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "صالح الباي": {
+    "nom_propre": "Pont Salah Bey",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q26257773",
+    "type": "pont",
+    "periode": "ottoman",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "سويقة": {
+    "nom_propre": "Soueïqa (Constantine)",
+    "wilaya": "Constantine",
+    "id_wikidata": "",
+    "type": "centre-ville",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "monument aux morts": {
+    "nom_propre": "Monument aux Morts (Constantine)",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q21012240",
+    "type": "monument",
+    "periode": "coloniale",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "نصب الأموات": {
+    "nom_propre": "Monument aux Morts (Constantine)",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q21012240",
+    "type": "monument",
+    "periode": "coloniale",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "سيرتا": {
+    "nom_propre": "Cirta (Constantine prehistorique)",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q1093156",
+    "type": "site archéologique",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "زينيت قسنطينة": {
+    "nom_propre": "Zenith de Constantine",
+    "wilaya": "Constantine",
+    "id_wikidata": "",
+    "type": "salle de conference",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "قاعة أحمد باي": {
+    "nom_propre": "Salle Ahmed Bey (Constantine)",
+    "wilaya": "Constantine",
+    "id_wikidata": "",
+    "type": "salle de conference",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "جيجيل": {
+    "nom_propre": "Jijel",
+    "wilaya": "Jijel",
+    "id_wikidata": "Q235718",
+    "type": "wilaya",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "زيامة المنصورية": {
+    "nom_propre": "Ziama Mansouriah",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "ville touristique",
+    "periode": "medievale",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "الغابة بارك": {
+    "nom_propre": "Foret Parc (Jijel)",
+    "wilaya": "Jijel",
+    "id_wikidata": "",
+    "type": "forêt",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "عين فوارة": {
+    "nom_propre": "Aïn El Fouara",
+    "wilaya": "Sétif",
+    "id_wikidata": "Q3076109",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "عين الدروج": {
+    "nom_propre": "Aïn El Drouj",
+    "wilaya": "Sidi Bel Abbès",
+    "id_wikidata": "",
+    "type": "source d'eau",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "اثار صدراتة": {
+    "nom_propre": "Ruines de Sadrata",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "Q1649881",
+    "type": "site archéologique",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "سوق أهراس": {
+    "nom_propre": "Souk Ahras",
+    "wilaya": "Souk Ahras",
+    "id_wikidata": "Q236772",
+    "type": "wilaya",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "hammam maskhoutin": {
+    "nom_propre": "Hammam Meskhoutine",
+    "wilaya": "Guelma",
+    "id_wikidata": "Q3126504",
+    "type": "source d'eau",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "guelma": {
+    "nom_propre": "Guelma",
+    "wilaya": "Guelma",
+    "id_wikidata": "Q235727",
+    "type": "wilaya",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ڨالمة": {
+    "nom_propre": "Guelma",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q235727",
+    "type": "wilaya",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "معرض الديناصورات": {
+    "nom_propre": "Exposition Dinosaures (Alger)",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "musée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "الصابلات": {
+    "nom_propre": "Plage Les Sablettes",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "منتزه الصابلات": {
+    "nom_propre": "Plage Les Sablettes",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "parc",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "الجزائر العاصمة": {
+    "nom_propre": "Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3561",
+    "type": "wilaya",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "mixte"
+  },
+  "capivi": {
+    "nom_propre": "Cap Ivi",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q23809397",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "mostaganem": {
+    "nom_propre": "Mostaganem",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q221445",
+    "type": "wilaya",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "les deux jumelles": {
+    "nom_propre": "Les Deux Jumelles (plage)",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "plage sablette": {
+    "nom_propre": "Plage Les Sablettes",
+    "wilaya": "Alger",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "alger": {
+    "nom_propre": "Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q3561",
+    "type": "wilaya",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "المسجد لكبير": {
+    "nom_propre": "Grande mosquée d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2386475",
+    "type": "mosquée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "casbah dalger": {
+    "nom_propre": "Casbah d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q662102",
+    "type": "site historique",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ميرامار": {
+    "nom_propre": "Plage Miramar",
+    "wilaya": "Skikda",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "سطورة": {
+    "nom_propre": "Stora (Skikda)",
+    "wilaya": "Skikda",
+    "id_wikidata": "Q3110253",
+    "type": "port",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "كاب إيفي": {
+    "nom_propre": "Cap Ivi",
+    "wilaya": "Mostaganem",
+    "id_wikidata": "Q23809397",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "عين تموشنت": {
+    "nom_propre": "Aïn Temouchent",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "Q233670",
+    "type": "wilaya",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "السبيعات": {
+    "nom_propre": "Plage Sebaat",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "Q134704700",
+    "type": "mer/plage",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "كاب فيقالو": {
+    "nom_propre": "Cap Figalo",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "Q23813051",
+    "type": "mer/plage",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "كاب فيڨالون": {
+    "nom_propre": "Cap Figalo",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "Q23813051",
+    "type": "mer/plage",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "بني صاف": {
+    "nom_propre": "Beni Saf",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "Q3019618",
+    "type": "ville touristique",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "بوجزار": {
+    "nom_propre": "Bou Djzar",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "Q2215105",
+    "type": "ville touristique",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "سبيعات": {
+    "nom_propre": "Plage Sebaat",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "Q134704700",
+    "type": "mer/plage",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "شاطيء حافر جمل": {
+    "nom_propre": "Plage Hafir Djemel (Tlemcen)",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "بو جزار": {
+    "nom_propre": "Bou Djzar",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "Q2215105",
+    "type": "ville touristique",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "قورايا": {
+    "nom_propre": "Yemma Gouraya",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q3572154",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "يما قورايا": {
+    "nom_propre": "Yama Gouraya",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q3572154",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "ياما قورايا": {
+    "nom_propre": "Yemma Gouraya",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q3572154",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "الميدراسين": {
+    "nom_propre": "Medracen",
+    "wilaya": "Batna",
+    "id_wikidata": "Q680998",
+    "type": "monument",
+    "periode": "numide",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "باتنة": {
+    "nom_propre": "Batna",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q215452",
+    "type": "wilaya",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "ظريح الرومية": {
+    "nom_propre": "Shrine of the Romans",
+    "wilaya": "Tipaza",
+    "id_wikidata": "",
+    "type": "monument",
+    "periode": "prehistorique",
+    "label": "FAC",
+    "sentiment": "négatif"
+  },
+  "تيبازا": {
+    "nom_propre": "Tipaza",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q235814",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "عين فكرون": {
+    "nom_propre": "Ain Fekroun",
+    "wilaya": "Oum El Bouaghi",
+    "id_wikidata": "",
+    "type": "ville touristique",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "ام بواقي": {
+    "nom_propre": "Oum El Bouaghi",
+    "wilaya": "Oum El Bouaghi",
+    "id_wikidata": "Q235705",
+    "type": "wilaya",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "شرايع": {
+    "nom_propre": "Cheraia",
+    "wilaya": "Skikda",
+    "id_wikidata": "Q1649260",
+    "type": "montagne",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "ولاد عطية": {
+    "nom_propre": "Ouled Attia",
+    "wilaya": "Skikda",
+    "id_wikidata": "Q1649314",
+    "type": "ville touristique",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "اغبال": {
+    "nom_propre": "Aghbal",
+    "wilaya": "Skikda",
+    "id_wikidata": "Q1648642",
+    "type": "ville touristique",
+    "periode": "moderne",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "تمنار": {
+    "nom_propre": "Tamanar",
+    "wilaya": "Skikda",
+    "id_wikidata": "",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "القل": {
+    "nom_propre": "Collo",
+    "wilaya": "Skikda",
+    "id_wikidata": "Q2983525",
+    "type": "ville touristique",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "tlemcen": {
+    "nom_propre": "Tlemcen",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q233632",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "باتنه": {
+    "nom_propre": "Batna",
+    "wilaya": "Batna",
+    "id_wikidata": "Q215452",
+    "type": "wilaya",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "أوقاس": {
+    "nom_propre": "Ouqas",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q2214081",
+    "type": "site archéologique",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "بني حماد": {
+    "nom_propre": "Kalaa des Beni Hammad",
+    "wilaya": "M'Sila",
+    "id_wikidata": "Q500367",
+    "type": "palais",
+    "periode": "hammadite",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "مغارة بني عاد": {
+    "nom_propre": "Grottes de Beni Add",
+    "wilaya": "Tlemcen",
+    "id_wikidata": "Q16640177",
+    "type": "grotte",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "مغارة أوقاس": {
+    "nom_propre": "Aokas Cave",
+    "wilaya": "Bejaïa",
+    "id_wikidata": "Q3117259",
+    "type": "grotte",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "تبسة": {
+    "nom_propre": "Tebessa",
+    "wilaya": "Tebessa",
+    "id_wikidata": "Q267224",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "قصر كاركلا": {
+    "nom_propre": "Arch of Caracalla (Tebessa)",
+    "wilaya": "Tebessa",
+    "id_wikidata": "",
+    "type": "palais",
+    "periode": "numide",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "مرسى مداغ": {
+    "nom_propre": "Madagh",
+    "wilaya": "Oran",
+    "id_wikidata": "Q3275202",
+    "type": "mer/plage",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "جزيرة رشقون": {
+    "nom_propre": "Rachgoun Island",
+    "wilaya": "Aïn Temouchent",
+    "id_wikidata": "Q12205453",
+    "type": "site naturel",
+    "periode": "phenicien",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "إيكوسيوم": {
+    "nom_propre": "Icosium",
+    "wilaya": "Alger",
+    "id_wikidata": "Q127430427",
+    "type": "site archéologique",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "مسجد العتيق": {
+    "nom_propre": "mosquée Al-Atik",
+    "wilaya": "Tebessa",
+    "id_wikidata": "Q137865056",
+    "type": "mosquée",
+    "periode": "islamique",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "سفار": {
+    "nom_propre": "Sefar",
+    "wilaya": "Illizi",
+    "id_wikidata": "Q22689835",
+    "type": "site archéologique",
+    "periode": "prehistorique",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "اهرامات لجدار": {
+    "nom_propre": "Pyramides de Jeddar",
+    "wilaya": "Tiaret",
+    "id_wikidata": "Q3032861",
+    "type": "monument",
+    "periode": "romain",
+    "label": "FAC",
+    "sentiment": "neutre"
+  },
+  "ضريح ماسينيسا": {
+    "nom_propre": "Mausolee de Massinissa",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q3491702",
+    "type": "site archéologique",
+    "periode": "numide",
+    "label": "LOC",
+    "sentiment": "négatif"
+  },
+  "خنشلۃ": {
+    "nom_propre": "Khenchela",
+    "wilaya": "Algérie",
+    "id_wikidata": "Q213950",
+    "type": "wilaya",
+    "periode": "romain",
+    "label": "LOC",
+    "sentiment": "neutre"
+  },
+  "lbibans": {
+    "nom_propre": "Bibans",
+    "wilaya": "Bordj Bou Arreridj",
+    "id_wikidata": "Q2900927",
+    "type": "montagne",
+    "periode": "ottoman",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "أحمد زبانة": {
+    "nom_propre": "Ahmed Zabana National Museum",
+    "wilaya": "Oran",
+    "id_wikidata": "Q3329040",
+    "type": "musée",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "شلال عين الصفراء": {
+    "nom_propre": "Aïn Séfra ",
+    "wilaya": "Naâma",
+    "id_wikidata": "Q2745712",
+    "type": "source d'eau",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "منارة رأس فالكون": {
+    "nom_propre": "Phare de Cap Falcon",
+    "wilaya": "Oran",
+    "id_wikidata": "Q23013087",
+    "type": "monument",
+    "periode": "colonial",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "الحي الإسباني": {
+    "nom_propre": "Sidi El Houari",
+    "wilaya": "Oran",
+    "id_wikidata": "Q3483151",
+    "type": "ville touristique",
+    "periode": "espagnole",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "متحف سيرتا": {
+    "nom_propre": "Musée public national Cirta",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q22946399",
+    "type": "musée",
+    "periode": "antique",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "مسرح الأوبرا": {
+    "nom_propre": "Opéra d'Alger",
+    "wilaya": "Alger",
+    "id_wikidata": "Q28495543",
+    "type": "Théâtre",
+    "periode": "moderne",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "جسر قسنطينة المعلق سيدي مسيد": {
+    "nom_propre": "Pont Sidi M'Cid",
+    "wilaya": "Constantine",
+    "id_wikidata": "Q12205505",
+    "type": "pont",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "الطاسيلي ناجر": {
+    "nom_propre": "Tassili N'Ajjer",
+    "wilaya": "Tamanrasset",
+    "id_wikidata": "Q190048",
+    "type": "site naturel",
+    "periode": "préhistorique",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "حديقة التجارب (الحامة)": {
+    "nom_propre": "Jardin d'essai du Hamma",
+    "wilaya": "Alger",
+    "id_wikidata": "Q608638",
+    "type": "parc",
+    "periode": "colonial français",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "شلالات منطقة الهراهير": {
+    "nom_propre": "Cascades d'El Herrahir",
+    "wilaya": "Naâma",
+    "id_wikidata": "Q110938092",
+    "type": "source d'eau",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  },
+  "جامع كتشاوة": {
+    "nom_propre": "Mosquée Ketchaoua",
+    "wilaya": "Alger",
+    "id_wikidata": "Q2471799",
+    "type": "mosquée",
+    "periode": "ottoman",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "ظريح إمدغاسن": {
+    "nom_propre": "Madghacen",
+    "wilaya": "Batna",
+    "id_wikidata": "Q1538575",
+    "type": "monument",
+    "periode": "numide",
+    "label": "FAC",
+    "sentiment": "negatif"
+  },
+  "basilique saint-augustin": {
+    "nom_propre": "Basilique Saint-Augustin",
+    "wilaya": "Annaba",
+    "id_wikidata": "Q1015167",
+    "type": "monument",
+    "periode": "colonial français",
+    "label": "FAC",
+    "sentiment": "positif"
+  },
+  "chréa": {
+    "nom_propre": "Chréa",
+    "wilaya": "Blida",
+    "id_wikidata": "Q98104123",
+    "type": "parc",
+    "periode": "naturel",
+    "label": "LOC",
+    "sentiment": "positif"
+  }
+}
